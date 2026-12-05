@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Family Is Ordained of God</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="site-header hero-header">
+    <div class="hero-copy">
+      <p class="eyebrow">A personal study of family, faith, and belonging</p>
+      <h1>The Family Is Ordained of God</h1>
+      <p class="hero-subtitle">Explore inspired teachings that help us build homes filled with love, purpose, and peace.</p>
+      <a class="button button-light" href="#explore">Begin exploring <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="quotes.html">Conference Quotes</a>
+    <a href="scriptures.html">Scriptures</a>
+    <a href="resources.html">Resources</a>
+    <a href="testimony.html">My Testimony</a>
+  </nav>
+
+  <main>
+    <section class="intro-card">
+      <h2>Why This Doctrine Matters</h2>
+
+      <p>
+        The Family Proclamation matters because it was given to us by our Heavenly Father through a prophet of God. We have been blessed to live in an age where we are able to receive revelation about the challenges and trials we are facing today. The Family Proclamation is an example of such inspired revelation. We must carefully read and consider the teachings the Proclamation presents if we are to receive all the blessings our Father has in store for us.
+      </p>
+    </section>
+
+    <section class="practice-card">
+      <h2>What the Proclamation Teaches</h2>
+
+      <p>
+        The Proclamation teaches us about the importance of marriage and
+        families and how they are central to God's plan for His children. It also teaches us about our divine nature and destiny as children of God.
+      </p>
+
+      <button class="button" onclick="toggleChallengePlanner()" aria-expanded="false" aria-controls="challenge-planner">
+        Choose a weekly family challenge
+      </button>
+
+      <div id="challenge-planner" class="challenge-planner hidden">
+        <p class="planner-intro">Choose one small action, make a plan, and keep the commitment visible throughout the week.</p>
+
+        <fieldset class="challenge-options">
+          <legend>This week's challenge</legend>
+          <label class="challenge-option"><input type="radio" name="challenge" value="Have one meaningful conversation" checked><span><strong>Have one meaningful conversation</strong><small>Set aside ten minutes to listen without distractions.</small></span></label>
+          <label class="challenge-option"><input type="radio" name="challenge" value="Serve someone in my family"><span><strong>Serve someone in my family</strong><small>Notice one need and help without being asked.</small></span></label>
+          <label class="challenge-option"><input type="radio" name="challenge" value="Pray for my family"><span><strong>Pray for my family</strong><small>Pray by name for someone you love each day.</small></span></label>
+          <label class="challenge-option"><input type="radio" name="challenge" value="Practice patience and forgiveness"><span><strong>Practice patience and forgiveness</strong><small>Pause, listen, and choose a gentle response.</small></span></label>
+        </fieldset>
+
+        <label class="field-label" for="commitment-plan">How will you keep this commitment?</label>
+        <textarea id="commitment-plan" rows="4" placeholder="For example: I will call my sister on Wednesday after dinner and put it on my calendar."></textarea>
+
+        <label class="reminder-toggle"><input type="checkbox" id="reminder-opt-in" onchange="toggleReminderField()"><span>I'd like a reminder by email</span></label>
+        <div id="reminder-field" class="hidden">
+          <label class="field-label" for="reminder-email">Email address</label>
+          <input id="reminder-email" type="email" placeholder="you@example.com" autocomplete="email">
+          <p class="field-help">Your email app will open with a reminder drafted. Nothing is sent automatically.</p>
+        </div>
+
+        <button class="button" type="button" onclick="saveChallenge()">Save my commitment</button>
+        <p id="challenge-status" class="challenge-status" role="status" aria-live="polite"></p>
+        <div id="saved-challenge" class="saved-challenge hidden"></div>
+      </div>
+    </section>
+
+    <section id="explore" class="explore-card">
+      <h2>Explore This Project</h2>
+
+      <p>Use the navigation menu above to study General Conference quotes, scriptures, additional resources, and my personal testimony.</p>
+      <div class="link-grid">
+        <a class="explore-link" href="quotes.html"><span class="link-icon">✦</span><span><strong>Conference quotes</strong><small>Words to ponder and share</small></span><span aria-hidden="true">→</span></a>
+        <a class="explore-link" href="scriptures.html"><span class="link-icon">⌂</span><span><strong>Related scriptures</strong><small>Promises for family life</small></span><span aria-hidden="true">→</span></a>
+        <a class="explore-link" href="testimony.html"><span class="link-icon">♡</span><span><strong>My testimony</strong><small>A personal reflection</small></span><span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
